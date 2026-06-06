@@ -1,0 +1,11 @@
+*.dSYM/
+*.elf
+*.o
+*.a
+*.user
+*.sln
+*.vcxproj
+*.filters
+*.opendb
+*.db
+*.DS_Store
